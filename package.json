@@ -1,0 +1,24 @@
+{
+	"name": "meta-ads-scraper",
+	"version": "1.0.0",
+	"description": "Scaffolded project for scraping ads from Meta (Facebook) pages. This repo contains a minimal skeleton of the requested structure.",
+	"license": "ISC",
+	"author": "",
+	"type": "module",
+	"main": "jest.config.js",
+	"directories": {
+		"test": "tests"
+	},
+	"scripts": {
+		"build": "tsc",
+		"dev": "ts-node src/index.ts",
+		"test": "jest --runInBand"
+	},
+	"devDependencies": {
+		"@types/jest": "^30.0.0",
+		"jest": "^30.2.0",
+		"ts-jest": "^29.4.6",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.3"
+	}
+}
